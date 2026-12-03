@@ -178,6 +178,7 @@ Reads the button state on GPIO 33:
 BLE JAMMER/
 ├── ble-jammer.ino     # Main Arduino sketch
 ├── ble-jammer.txt     # Original pinout notes
+├── LICENSE            # MIT License
 └── README.md          # This file
 ```
 
